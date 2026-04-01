@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy — Shyam's Dashboard</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Georgia", serif;
+      background: #fafaf8;
+      color: #1a1a1a;
+      line-height: 1.75;
+      padding: 3rem 1.5rem;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e0e0d8;
+      border-radius: 4px;
+      padding: 4rem 4rem 3rem;
+    }
+    .header { margin-bottom: 2.5rem; border-bottom: 2px solid #1a3a5c; padding-bottom: 1.5rem; }
+    .app-name { font-family: "Arial", sans-serif; font-size: 0.85rem; letter-spacing: 0.15em; text-transform: uppercase; color: #2c5f8a; font-weight: 700; margin-bottom: 0.5rem; }
+    h1 { font-size: 2rem; font-weight: 400; color: #1a3a5c; line-height: 1.2; margin-bottom: 0.75rem; }
+    .meta { font-size: 0.875rem; color: #777; font-family: "Arial", sans-serif; }
+    h2 { font-family: "Arial", sans-serif; font-size: 1rem; font-weight: 700; color: #1a3a5c; text-transform: uppercase; letter-spacing: 0.08em; margin: 2.5rem 0 0.75rem; }
+    p { margin-bottom: 1rem; font-size: 0.9375rem; color: #333; }
+    ul { margin: 0.5rem 0 1rem 1.5rem; }
+    ul li { margin-bottom: 0.4rem; font-size: 0.9375rem; color: #333; }
+    .highlight-box {
+      background: #f0f4f8;
+      border-left: 3px solid #2c5f8a;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+      font-size: 0.9rem;
+      font-family: "Arial", sans-serif;
+      color: #444;
+    }
+    a { color: #2c5f8a; }
+    footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #e0e0d8; font-size: 0.8125rem; color: #999; font-family: "Arial", sans-serif; text-align: center; }
+    @media (max-width: 600px) { .container { padding: 2rem 1.5rem; } }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="app-name">Shyam's Dashboard</div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective Date: March 31, 2026 &nbsp;·&nbsp; Version 1.0</div>
+  </div>
+
+  <div class="highlight-box">
+    <strong>Summary:</strong> Shyam's Dashboard is a personal, single-user application. Your data is your own. It is never sold, shared, or used for advertising. It exists solely to power your personal dashboard.
+  </div>
+
+  <h2>1. Who We Are</h2>
+  <p>Shyam's Dashboard ("the Application") is a personal productivity and financial tracking application developed and operated solely by Shyam Rao ("the Owner," "I," "me"). The Application is not a commercial product and has no users other than its owner.</p>
+  <p>Contact: The owner can be reached for any privacy-related inquiries directly.</p>
+
+  <h2>2. What Data Is Collected</h2>
+  <p>The Application collects and processes the following categories of personal data:</p>
+  <ul>
+    <li><strong>Financial data:</strong> Bank account balances, transaction history, credit card activity, and related financial records, obtained via the Plaid API with your explicit authorization.</li>
+    <li><strong>Health data:</strong> Manually entered body weight measurements and personal health goals.</li>
+    <li><strong>Productivity data:</strong> Tasks, goals, priorities, and progress records you create within the Application.</li>
+    <li><strong>Authentication data:</strong> Email address and hashed password, managed by Supabase Auth. Multi-factor authentication credentials (TOTP).</li>
+    <li><strong>Usage data:</strong> Application session information managed by Supabase Auth (login timestamps, session tokens).</li>
+  </ul>
+
+  <h2>3. How Data Is Used</h2>
+  <p>All data collected by the Application is used exclusively for the following purposes:</p>
+  <ul>
+    <li>To display your personal financial, health, and productivity information within the Application.</li>
+    <li>To sync data across your devices (desktop and mobile) via Supabase's cloud infrastructure.</li>
+    <li>To authenticate your identity and maintain secure sessions.</li>
+  </ul>
+  <p>Your data is <strong>never</strong> used for advertising, marketing, analytics, model training, profiling, or any purpose beyond the above.</p>
+
+  <h2>4. Data Sharing</h2>
+  <p>Your personal data is not sold, rented, or shared with any third parties for their own purposes. Data is transmitted to the following third-party service providers solely as necessary for the Application to function:</p>
+  <ul>
+    <li><strong>Supabase (supabase.com):</strong> Cloud database and authentication provider. Data is stored encrypted at rest on Supabase's infrastructure. Supabase's Privacy Policy applies to their handling of infrastructure-level data.</li>
+    <li><strong>Plaid (plaid.com):</strong> Financial data aggregation service. Plaid connects to your financial institutions with your explicit authorization. Plaid's Privacy Policy and End User Privacy Policy govern Plaid's handling of your financial credentials and data.</li>
+  </ul>
+
+  <h2>5. Financial Data and Plaid</h2>
+  <p>The Application uses Plaid Technologies, Inc. to connect to your financial institutions. By connecting your accounts, you authorize Plaid to retrieve financial data on your behalf. Plaid's End User Privacy Policy is available at <a href="https://plaid.com/legal/#end-user-privacy-policy" target="_blank">plaid.com/legal</a>.</p>
+  <p>The Application stores Plaid access tokens in the database to enable ongoing data synchronization. These tokens are treated as secrets and are never exposed to client-side code or transmitted beyond the secure Supabase Edge Function environment.</p>
+
+  <h2>6. Data Security</h2>
+  <p>The Application implements the following security measures to protect your data:</p>
+  <ul>
+    <li>All data in transit is encrypted using TLS 1.2 or higher.</li>
+    <li>All data at rest is encrypted using AES-256 on Supabase's infrastructure.</li>
+    <li>Database access is governed by Row Level Security (RLS) policies ensuring data is only accessible to the authenticated owner.</li>
+    <li>Multi-factor authentication (MFA) is required to access the Application.</li>
+    <li>Session tokens expire and require re-authentication after periods of inactivity.</li>
+  </ul>
+
+  <h2>7. Data Retention and Deletion</h2>
+  <p>Data is retained for as long as the Application is in use, subject to the following:</p>
+  <ul>
+    <li><strong>Financial transaction data:</strong> Retained for up to 7 years to support personal financial record-keeping.</li>
+    <li><strong>Health and productivity data:</strong> Retained until deleted by the owner.</li>
+    <li><strong>Authentication logs:</strong> Retained for 90 days.</li>
+  </ul>
+  <p>As the sole user, I may delete any or all data at any time via the Application interface or the Supabase dashboard. Upon application decommission, all data will be permanently deleted.</p>
+
+  <h2>8. Your Rights</h2>
+  <p>As the sole user of this Application, you (the owner) have complete control over your data, including the right to access, correct, export, or permanently delete all data stored in the Application at any time.</p>
+  <p>If you are visiting this privacy policy as a third party and believe your data has been collected in error, please contact the owner directly to request deletion.</p>
+
+  <h2>9. Cookies and Local Storage</h2>
+  <p>The Application uses browser local storage and device storage solely to maintain your authentication session (Supabase session token). No third-party cookies or tracking technologies are used.</p>
+
+  <h2>10. Children's Privacy</h2>
+  <p>The Application is intended for use solely by its adult owner. No data from minors is knowingly collected.</p>
+
+  <h2>11. Changes to This Policy</h2>
+  <p>This Privacy Policy may be updated periodically. The effective date at the top of this page reflects the date of the most recent revision. Continued use of the Application after any revision constitutes acceptance of the updated policy.</p>
+
+  <h2>12. Contact</h2>
+  <p>For any questions, concerns, or data requests related to this Privacy Policy, please contact the Application owner directly.</p>
+
+  <footer>
+    &copy; 2026 Shyam's Dashboard. This policy was last updated on March 31, 2026.
+  </footer>
+</div>
+</body>
+</html>
